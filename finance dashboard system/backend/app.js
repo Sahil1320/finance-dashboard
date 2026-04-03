@@ -27,6 +27,11 @@ app.get('/health', (req, res) => {
   res.json({ success: true, message: 'Finance Dashboard API is running', timestamp: new Date() });
 });
 
+app.get('/', (req, res) => {
+  res.json({ success: true, message: "Welcome to Astra Finance API!" });
+});
+
+
 // ── API Routes ─────────────────────────────────────────────────────────────
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
